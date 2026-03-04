@@ -1,0 +1,9 @@
+curl -X POST http://localhost:3000/post \
+  -H "Content-Type: application/json" \
+  -d '{"title": "Hello World", "authorEmail": "alice@prisma.io"}'
+
+curl http://localhost:3000/feed
+
+curl -X PUT http://localhost:3000/publish/1
+
+curl http://localhost:3000/filtered-posts/hello
